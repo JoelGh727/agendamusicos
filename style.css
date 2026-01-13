@@ -1,0 +1,95 @@
+/* ===== BASE ===== */
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  background: #f5f7f9;
+}
+
+.container {
+  max-width: 520px;
+  margin: auto;
+}
+
+/* ===== BUSCADOR ===== */
+#search {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+#search:focus {
+  outline: none;
+  border-color: #0b6fa4;
+}
+
+/* ===== TÍTULO DE MES ===== */
+.month-title {
+  margin: 24px 0 12px;
+  text-align: center;
+  font-weight: 700;
+  color: #1f3c4d;
+  text-transform: uppercase;
+}
+
+/* ===== TARJETAS ===== */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+summary {
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  cursor: pointer;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+.card[open] summary {
+  background: #0b6fa4;
+  color: #ffffff;
+}
+
+.date {
+  font-weight: 700;
+  min-width: 95px;
+  text-transform: capitalize;
+}
+
+.title {
+  margin-left: 12px;
+  font-weight: 500;
+}
+
+/* ===== CONTENIDO ===== */
+.content {
+  padding: 14px 16px;
+  border-top: 1px solid #eaeaea;
+}
+
+.content p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* ===== RESALTADO ===== */
+.highlight {
+  background: #fff3a0;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
